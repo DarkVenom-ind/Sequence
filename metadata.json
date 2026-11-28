@@ -1,0 +1,8 @@
+{
+  "name": "Sequence",
+  "description": "An online multiplayer Sequence board game supporting 2-player, 3-player, 4-player (2 teams of 2), and 6-player (2 teams of 3 or 3 teams of 2) team play, player avatars, authentic 10x10 mechanics, and desktop sidebar hand layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,1158 @@
+{
+  "H7PPAR": {
+    "id": "H7PPAR",
+    "version": 2,
+    "createdAt": 1788786928180,
+    "gameMode": "2p",
+    "targetPlayers": 2,
+    "sequencesToWin": 2,
+    "status": "lobby",
+    "players": [
+      {
+        "id": "p_h7ppar_host",
+        "token": "t_h7ppar_host",
+        "name": "Player 1",
+        "avatar": "crown",
+        "color": "blue",
+        "teamName": "Team Blue",
+        "seatIndex": 0,
+        "isHost": true,
+        "isConnected": true,
+        "hand": [],
+        "sequencesCount": 0
+      }
+    ],
+    "currentPlayerIndex": 0,
+    "board": [
+      [
+        {
+          "row": 0,
+          "col": 0,
+          "card": null,
+          "isCorner": true,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "card": {
+            "rank": "6",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "card": {
+            "rank": "7",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "card": {
+            "rank": "8",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "card": {
+            "rank": "9",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 0,
+          "col": 5,
+          "card": {
+            "rank": "10",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 0,
+          "col": 6,
+          "card": {
+            "rank": "Q",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 0,
+          "col": 7,
+          "card": {
+            "rank": "K",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 0,
+          "col": 8,
+          "card": {
+            "rank": "A",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 0,
+          "col": 9,
+          "card": null,
+          "isCorner": true,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ],
+      [
+        {
+          "row": 1,
+          "col": 0,
+          "card": {
+            "rank": "5",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "card": {
+            "rank": "K",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "card": {
+            "rank": "A",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "card": {
+            "rank": "A",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "card": {
+            "rank": "K",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 1,
+          "col": 5,
+          "card": {
+            "rank": "Q",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 1,
+          "col": 6,
+          "card": {
+            "rank": "10",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 1,
+          "col": 7,
+          "card": {
+            "rank": "9",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 1,
+          "col": 8,
+          "card": {
+            "rank": "8",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 1,
+          "col": 9,
+          "card": {
+            "rank": "2",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ],
+      [
+        {
+          "row": 2,
+          "col": 0,
+          "card": {
+            "rank": "4",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "card": {
+            "rank": "Q",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "card": {
+            "rank": "3",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "card": {
+            "rank": "2",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "card": {
+            "rank": "A",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 2,
+          "col": 5,
+          "card": {
+            "rank": "K",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 2,
+          "col": 6,
+          "card": {
+            "rank": "Q",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 2,
+          "col": 7,
+          "card": {
+            "rank": "10",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 2,
+          "col": 8,
+          "card": {
+            "rank": "7",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 2,
+          "col": 9,
+          "card": {
+            "rank": "3",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ],
+      [
+        {
+          "row": 3,
+          "col": 0,
+          "card": {
+            "rank": "3",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "card": {
+            "rank": "10",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "card": {
+            "rank": "4",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "card": {
+            "rank": "Q",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "card": {
+            "rank": "10",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "card": {
+            "rank": "9",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 3,
+          "col": 6,
+          "card": {
+            "rank": "8",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 3,
+          "col": 7,
+          "card": {
+            "rank": "9",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 3,
+          "col": 8,
+          "card": {
+            "rank": "6",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 3,
+          "col": 9,
+          "card": {
+            "rank": "4",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ],
+      [
+        {
+          "row": 4,
+          "col": 0,
+          "card": {
+            "rank": "2",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "card": {
+            "rank": "9",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "card": {
+            "rank": "5",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "card": {
+            "rank": "K",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "card": {
+            "rank": "3",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 4,
+          "col": 5,
+          "card": {
+            "rank": "2",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 4,
+          "col": 6,
+          "card": {
+            "rank": "7",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 4,
+          "col": 7,
+          "card": {
+            "rank": "8",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 4,
+          "col": 8,
+          "card": {
+            "rank": "5",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 4,
+          "col": 9,
+          "card": {
+            "rank": "5",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ],
+      [
+        {
+          "row": 5,
+          "col": 0,
+          "card": {
+            "rank": "A",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "card": {
+            "rank": "8",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "card": {
+            "rank": "6",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "card": {
+            "rank": "A",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 5,
+          "col": 4,
+          "card": {
+            "rank": "4",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 5,
+          "col": 5,
+          "card": {
+            "rank": "5",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 5,
+          "col": 6,
+          "card": {
+            "rank": "6",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 5,
+          "col": 7,
+          "card": {
+            "rank": "7",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 5,
+          "col": 8,
+          "card": {
+            "rank": "4",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 5,
+          "col": 9,
+          "card": {
+            "rank": "6",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ],
+      [
+        {
+          "row": 6,
+          "col": 0,
+          "card": {
+            "rank": "K",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 6,
+          "col": 1,
+          "card": {
+            "rank": "7",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 6,
+          "col": 2,
+          "card": {
+            "rank": "7",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 6,
+          "col": 3,
+          "card": {
+            "rank": "2",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 6,
+          "col": 4,
+          "card": {
+            "rank": "3",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 6,
+          "col": 5,
+          "card": {
+            "rank": "4",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 6,
+          "col": 6,
+          "card": {
+            "rank": "5",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 6,
+          "col": 7,
+          "card": {
+            "rank": "6",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 6,
+          "col": 8,
+          "card": {
+            "rank": "3",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 6,
+          "col": 9,
+          "card": {
+            "rank": "7",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ],
+      [
+        {
+          "row": 7,
+          "col": 0,
+          "card": {
+            "rank": "Q",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 7,
+          "col": 1,
+          "card": {
+            "rank": "6",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 7,
+          "col": 2,
+          "card": {
+            "rank": "8",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 7,
+          "col": 3,
+          "card": {
+            "rank": "9",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 7,
+          "col": 4,
+          "card": {
+            "rank": "10",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 7,
+          "col": 5,
+          "card": {
+            "rank": "Q",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 7,
+          "col": 6,
+          "card": {
+            "rank": "K",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 7,
+          "col": 7,
+          "card": {
+            "rank": "A",
+            "suit": "diamonds"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 7,
+          "col": 8,
+          "card": {
+            "rank": "2",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 7,
+          "col": 9,
+          "card": {
+            "rank": "8",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ],
+      [
+        {
+          "row": 8,
+          "col": 0,
+          "card": {
+            "rank": "10",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 8,
+          "col": 1,
+          "card": {
+            "rank": "5",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 8,
+          "col": 2,
+          "card": {
+            "rank": "4",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 8,
+          "col": 3,
+          "card": {
+            "rank": "3",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 8,
+          "col": 4,
+          "card": {
+            "rank": "2",
+            "suit": "hearts"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 8,
+          "col": 5,
+          "card": {
+            "rank": "A",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 8,
+          "col": 6,
+          "card": {
+            "rank": "K",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 8,
+          "col": 7,
+          "card": {
+            "rank": "Q",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 8,
+          "col": 8,
+          "card": {
+            "rank": "10",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 8,
+          "col": 9,
+          "card": {
+            "rank": "9",
+            "suit": "clubs"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ],
+      [
+        {
+          "row": 9,
+          "col": 0,
+          "card": null,
+          "isCorner": true,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 9,
+          "col": 1,
+          "card": {
+            "rank": "9",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 9,
+          "col": 2,
+          "card": {
+            "rank": "8",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 9,
+          "col": 3,
+          "card": {
+            "rank": "7",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 9,
+          "col": 4,
+          "card": {
+            "rank": "6",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 9,
+          "col": 5,
+          "card": {
+            "rank": "5",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 9,
+          "col": 6,
+          "card": {
+            "rank": "4",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 9,
+          "col": 7,
+          "card": {
+            "rank": "3",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 9,
+          "col": 8,
+          "card": {
+            "rank": "2",
+            "suit": "spades"
+          },
+          "isCorner": false,
+          "chip": null,
+          "sequenceIds": []
+        },
+        {
+          "row": 9,
+          "col": 9,
+          "card": null,
+          "isCorner": true,
+          "chip": null,
+          "sequenceIds": []
+        }
+      ]
+    ],
+    "drawDeck": [],
+    "discardPile": [],
+    "sequences": [],
+    "winner": null,
+    "winningTeam": null,
+    "lastMove": null,
+    "logs": [
+      {
+        "id": "log_join_1788786950616",
+        "text": "Player 2 joined the room as Team GREEN.",
+        "type": "info",
+        "playerColor": "green",
+        "timestamp": 1788786950616
+      },
+      {
+        "id": "log_init_1788786928180",
+        "text": "Room H7PPAR is active and waiting for Player 2 to join.",
+        "type": "info",
+        "timestamp": 1788786928180
+      }
+    ]
+  }
+}
